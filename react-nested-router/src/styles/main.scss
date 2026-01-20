@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+a {
+  margin-right: 10px;
+  text-decoration: none;
+  color: blue;
+
+  &:hover {
+    text-decoration: underline;
+  }
+}
